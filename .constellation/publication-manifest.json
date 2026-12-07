@@ -4,19 +4,19 @@
     "identity": "mnichols08/constellation@a7693a4fbeb78b587debc17a8da9aaff67acdbb6",
     "account": "mnichols08",
     "configurationDigest": "sha256:42de25d289ab2f5047ac0d8ddb4bb0ecc96a332eda7c163bf6065241e154aba2",
-    "evidenceDigest": "sha256:0009dcad068a5d8d571eda0106eb797271ebe75251098669c53c9bbc85d15ac8"
+    "evidenceDigest": "sha256:534447621b4f5feb35fd54030e4969b2247e3a376188849e4b3f05a9cf9fc83e"
   },
-  "referenceDate": "2026-12-06",
+  "referenceDate": "2026-12-07",
   "artifact": {
     "format": "svg",
     "filename": "constellation.svg",
-    "digest": "sha256:f74742618401d00c703b5c677368abe22a23834ebca94bb81d8f8a2d239ae0a2",
-    "bytes": 82712
+    "digest": "sha256:3e070b3ac81abcf176c3e6652a609969db195a3a8f3362e6a0db17f6940e8826",
+    "bytes": 82141
   },
   "destination": {
     "identity": "mnichols08/constellation@output"
   },
-  "revision": 57,
+  "revision": 58,
   "generation": "success",
   "diagnostics": []
 }
