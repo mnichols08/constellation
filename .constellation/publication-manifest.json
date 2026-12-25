@@ -6,17 +6,17 @@
     "configurationDigest": "sha256:42de25d289ab2f5047ac0d8ddb4bb0ecc96a332eda7c163bf6065241e154aba2",
     "evidenceDigest": "sha256:919d0b6b683b393305a85bd525a02227484379d91ad68ed94823e6ec75515ab2"
   },
-  "referenceDate": "2026-12-24",
+  "referenceDate": "2026-12-25",
   "artifact": {
     "format": "svg",
     "filename": "constellation.svg",
-    "digest": "sha256:e78800e8a02a1d5cd56ae1602b452645676b3da6de38c9e839a0ed92ce064d10",
+    "digest": "sha256:9e011fa5f3d61b09437d3728f9ae7857ef8883fcc8fc7f97cee25f9174dbc0f4",
     "bytes": 82163
   },
   "destination": {
     "identity": "mnichols08/constellation@output"
   },
-  "revision": 75,
+  "revision": 76,
   "generation": "success",
   "diagnostics": []
 }
